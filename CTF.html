@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>CTF Sayt (10 ta savol)</title>
+  <link rel="stylesheet" href="./CTF.css">
+</head>
+<body>
+
+  <h1>BETA TEAM</h1>
+  <div class="container">
+    <!-- Savollar -->
+    <div class="card">
+      <div class="question-title">Savol 1: bob:12345678 userini home directorisida yashirin quiz papka bor uni ichida quiz dastur bor uni ichidagi  savolarga togri javob bersangiz sizga qaysi faylni oqishni korsatadi sizga userni beradi siz u userga kirib konfiguratsion faylni ichida blok degan fayl yaratin userni home directirisida file_check degan binary faylni ishga tushirib flagni oling</div>
+      <input type="text" id="answer1">
+      <button onclick="checkAnswer('answer1', 'Pwn3r5{4bece9f310a447aee1c13a8527785f24}', 'result1')">Tekshir</button>
+      <div id="result1" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 2: /var papkani ichida notanish bekitilgan papka bor u papkada 4 ta qism bor bitta sozni 4 ga bolganmiz siz 4 talasini qoshib userni home papkasida hash degan dastur bor uni ishlatib tekshirasiz agar togri yozgan bolsangiz sizga flagni beradi</div>
+      <input type="text" id="answer2">
+      <button onclick="checkAnswer('answer2', 'Pwn3r5{4bece9f310a447aee1c13a8527785f24}', 'result2')">Tekshir</button>
+      <div id="result2" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 3:   level2:level2 bu userni ichida ls degan comanda ishlamaydi uni togirlagandan keyin / (root) dan keyin no tanish yashirin papka bori uni ichiga orig degan fayl yaratib u faylni userga rwx guruhga r-x otherga  —x xuquqlarini berasiz hammaga keyin egasi va gruhini bob qiling keyin userni home papkasida Dir degan papka bor uni ichiga kirib check degan binary fayl bor ushani ishlatsangiz agar xammasini togri qilgan bolsangiz sizga flag beradi</div>
+      <input type="text" id="answer3">
+      <button onclick="checkAnswer('answer3', 'Pwn3r5{be71cec111c1e6477b021ab934c9c982}', 'result3')">Tekshir</button>
+      <div id="result3" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 4:   level3:level3 userini home kataligida 4-topshiriq degan papka bor  uni ichida tekshiruv degan binary fayl bor userni home papkasida Lion degan fayl bor uni ichidan awk ishlatish orqali  2 chisi va 4 chisini olish kerak usha comandasini tekshiruv binary faylini ishlatsangiz sizdan qanaqa qilib awk bilan 2 chi va 4 chi ni olishni soraydi va siz usha comandani yozishingiz kerak esizdan chiqmasin  ~/Lion mashini comandani oxirida yozing </div>
+      <input type="text" id="answer4">
+      <button onclick="checkAnswer('answer4', 'Pwn3r5{657ce86690fb0c0663964500831381fc}', 'result4')">Tekshir</button>
+      <div id="result4" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 5:   foydalanuvchining uy katalogida 5-topshiriq degan file bor unda check degan binary file bor unda 3 ta topshiriq bor ularni barchasini togri bajarsangiz sizga flag beradi 1 topshiriqda siz file_A.txt file yaratib uni file_B.txt ga symlink qilasiz togri qilsangiz 2 topshiriqa otadi unda siz user yaratishingiz kerak boladi uni nomini va parolini qanday qoyishingizni 2 topshiriqqa otganingizda otganingizda ozi aytadi hammasini togri qilsangiz 3 (oxirigi) topshiriqda yaratgan useringizni bloklash orqali flagni olasiz</div>
+      <input type="text" id="answer5">
+      <button onclick="checkAnswer('answer5', 'Pwn3r5{255c2913a75017f96083009b89de89e9}', 'result5')">Tekshir</button>
+      <div id="result5" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 6:  tizimda user degan fayl bor uni toping va login parolni web saytga yozing va .flaglog faylini login qilganda bittada oqiydigan qiling  </div>
+      <input type="text" id="answer6">
+      <button onclick="checkAnswer('answer6', 'Pwn3r5{817a7a7592055f80ecb91f87a7a02725}', 'result6')">Tekshir</button>
+      <div id="result6" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 7:  user1:passwd  siz bu foydalanuvchi bilan tizimga kirishingiz mumkin ammo root foydalanuvchisiga kir olmaysiz /root/flag.txt sizga checklangan komanda bor u bilan flag.txt olin va oqing  mana sharti</div>
+      <input type="text" id="answer7">
+      <button onclick="checkAnswer('answer7', 'Pwn3r5{3c1de9dad429ac12c0d391e3446ac58f}', 'result7')">Tekshir</button>
+      <div id="result7" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 8: flag8 ni kiriting</div>
+      <input type="text" id="answer8">
+      <button onclick="checkAnswer('answer8', 'flag{eight}', 'result8')">Tekshir</button>
+      <div id="result8" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 9: flag9 ni kiriting</div>
+      <input type="text" id="answer9">
+      <button onclick="checkAnswer('answer9', 'flag{nine}', 'result9')">Tekshir</button>
+      <div id="result9" class="result"></div>
+    </div>
+
+    <div class="card">
+      <div class="question-title">Savol 10: flag10 ni kiriting</div>
+      <input type="text" id="answer10">
+      <button onclick="checkAnswer('answer10', 'flag{ten}', 'result10')">Tekshir</button>
+      <div id="result10" class="result"></div>
+    </div>
+  </div>
+  <script src="./CTF.js"></script>
+</body>
+</html>
